@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background-color: #f5f6fa;
+}
+h2 {
+  background: #2d3436;
+  color: #fff;
+  padding: 10px 0;
+  margin: 0;
+}
+#map {
+  height: 80vh;
+  width: 100%;
+}
+.controls {
+  margin: 10px;
+}
+button {
+  background: #0984e3;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #74b9ff;
+}
+#info {
+  font-weight: bold;
+}
